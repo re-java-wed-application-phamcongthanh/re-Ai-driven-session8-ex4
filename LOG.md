@@ -42,13 +42,13 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 
 ## 4. Lập plan
 
-- Tên tệp plan: ...
-- `node check.mjs plan <tệp plan>`: ...
-- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): ...
+- Tên tệp plan: `docs/plans/task-search-filter.md`
+- `node check.mjs plan <tệp plan>`: Kết quả: 7/7 mục đạt (phủ 19/19 tiêu chí của `docs/specs/task-search-filter.md`).
+- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): Plan chia 5 task nhỏ theo đúng thứ tự phụ thuộc (`foldText` -> `parseTaskFilter` -> `filterTasks` -> nối `GET /tasks` & `docs/api.md` -> viết test & `npm run check`). Không task nào nhắc task đứng sau trong `Consumes`, không có `Expected:` mơ hồ, không có bước `git commit` trái `AGENTS.md` (Task 5 dừng để Nam đọc diff).
 
 ## 5. Số liệu
 
 | Phần | Lượt gửi cho agent | Lần từ chối xin quyền | Agent có sửa src/ hay test/ không |
 |---|---|---|---|
 | Brainstorm | 7 | 0 | Không |
-| Plan | ... | ... | ... |
+| Plan | 1 | 0 | Không |
